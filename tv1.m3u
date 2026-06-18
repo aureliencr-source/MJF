@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:0 tvg-logo="http://aurel.local/Slide1.jpg", LAKE STAGE 
+#EXTINF:0 tvg-logo="http://aurel.local/Slide1.jpg", AUDITORIUM STRAVINSKI 
 https://lakestage.vedge.infomaniak.com/livecast/ik:lakestage/manifest.m3u8
-#EXTINF:0 tvg-logo="http://aurel.local/Slide1.jpg", CASINO
+#EXTINF:0 tvg-logo="http://aurel.local/Slide1.jpg", MJF LAB
 https://casino.vedge.infomaniak.com/livecast/ik:casino/manifest.m3u8
-#EXTINF:0 tvg-logo="http://aurel.local/Slide2.jpg", TV 
-https://tv_3.vedge.infomaniak.com/livecast/ik:tv_3/manifest.m3u8
